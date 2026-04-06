@@ -288,7 +288,7 @@ const app = express();
 app.use(express.static(__dirname + '/public'));
 ```
 
-Great, now you should be able to restart you replit lab, and visit the `/` endpoint. You should see the chat app. If you open up the console, you should see the `chat.js` file being loaded.
+Great, now you should be able to restart you replit lab, and visit the `/` endpoint. You should see the chat app. If you open up the console, you should see the `chat.js` file being loaded.   
 
 11. Next, let's register the `/chat` endpoint.
 
